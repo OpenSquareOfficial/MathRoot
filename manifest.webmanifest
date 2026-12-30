@@ -1,0 +1,18 @@
+{
+  "name": "MathRoot \u2014 Open Square",
+  "short_name": "MathRoot",
+  "description": "Understand mathematics from the root.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
