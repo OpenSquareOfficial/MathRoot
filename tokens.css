@@ -1,0 +1,158 @@
+/* ==========================================================================
+   MathRoot Design Tokens — Open Square Brand System
+   Signature Palette: Black · White · Strategic Red
+   ========================================================================== */
+
+:root {
+  /* Fonts */
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Core Brand Accent (Open Square Red) */
+  --brand-red: #dc1e2e;
+  --brand-red-hover: #b81624;
+  --brand-red-active: #96101c;
+  --brand-red-soft: #fdf1f2;
+  --brand-red-border: #f4c6ca;
+  --brand-red-text: #b81624;
+
+  /* Light Theme Surfaces & Ink */
+  --bg-page: #f5f5f6;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #fafafa;
+  --bg-surface-muted: #efefefe6;
+  --bg-elevated: #ffffff;
+  --bg-sidebar: #0d0d0e;
+  --bg-sidebar-hover: #1b1b1d;
+  --bg-sidebar-active: #242428;
+
+  --ink-primary: #0d0d0e;
+  --ink-secondary: #4a4a52;
+  --ink-tertiary: #71717a;
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: #a1a1aa;
+
+  --border-subtle: #e6e6e9;
+  --border-default: #d4d4d8;
+  --border-strong: #0d0d0e;
+
+  /* Semantic Learning Status Colors (restrained & accessible) */
+  --status-mastered-bg: #eef7f1;
+  --status-mastered-border: #b7dcc4;
+  --status-mastered-text: #166534;
+  --status-mastered-dot: #1f8a4c;
+
+  --status-developing-bg: #f0f4f8;
+  --status-developing-border: #c5d4e6;
+  --status-developing-text: #1e4268;
+  --status-developing-dot: #2b6cb0;
+
+  --status-learning-bg: #faf6eb;
+  --status-learning-border: #e5d4a6;
+  --status-learning-text: #7a520c;
+  --status-learning-dot: #c98a1c;
+
+  --status-needs-bg: #fdf1f2;
+  --status-needs-border: #f2bfc4;
+  --status-needs-text: #b81624;
+  --status-needs-dot: #dc1e2e;
+
+  --status-idle-bg: #f4f4f5;
+  --status-idle-border: #dedee3;
+  --status-idle-text: #5a5a63;
+  --status-idle-dot: #9e9ea7;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(13, 13, 14, 0.04);
+  --shadow-sm: 0 2px 6px rgba(13, 13, 14, 0.05), 0 1px 2px rgba(13, 13, 14, 0.03);
+  --shadow-md: 0 8px 24px rgba(13, 13, 14, 0.08), 0 2px 6px rgba(13, 13, 14, 0.04);
+  --shadow-lg: 0 18px 40px rgba(13, 13, 14, 0.14);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* Spacing & Layout */
+  --sidebar-width: 256px;
+  --topbar-height: 60px;
+  --content-max-width: 1240px;
+  --transition-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --focus-ring: 0 0 0 3px rgba(220, 30, 46, 0.28);
+}
+
+[data-theme='dark'] {
+  --brand-red: #ee3342;
+  --brand-red-hover: #f44a58;
+  --brand-red-active: #c81e2d;
+  --brand-red-soft: rgba(238, 51, 66, 0.14);
+  --brand-red-border: rgba(238, 51, 66, 0.36);
+  --brand-red-text: #ff7b86;
+
+  --bg-page: #0a0a0b;
+  --bg-surface: #131315;
+  --bg-surface-subtle: #18181b;
+  --bg-surface-muted: #202024;
+  --bg-elevated: #1b1b1e;
+  --bg-sidebar: #070708;
+  --bg-sidebar-hover: #141416;
+  --bg-sidebar-active: #1f1f23;
+
+  --ink-primary: #f5f5f7;
+  --ink-secondary: #b4b4bc;
+  --ink-tertiary: #84848f;
+  --ink-inverse: #0d0d0e;
+  --ink-inverse-muted: #71717a;
+
+  --border-subtle: #232327;
+  --border-default: #303036;
+  --border-strong: #f5f5f7;
+
+  --status-mastered-bg: rgba(34, 139, 77, 0.15);
+  --status-mastered-border: rgba(74, 194, 118, 0.32);
+  --status-mastered-text: #6fd395;
+  --status-mastered-dot: #3cb371;
+
+  --status-developing-bg: rgba(59, 130, 206, 0.15);
+  --status-developing-border: rgba(96, 165, 250, 0.32);
+  --status-developing-text: #8bbdf5;
+  --status-developing-dot: #5b9ce6;
+
+  --status-learning-bg: rgba(217, 155, 38, 0.15);
+  --status-learning-border: rgba(242, 190, 76, 0.32);
+  --status-learning-text: #f3c86a;
+  --status-learning-dot: #e6a932;
+
+  --status-needs-bg: rgba(238, 51, 66, 0.15);
+  --status-needs-border: rgba(238, 51, 66, 0.38);
+  --status-needs-text: #ff7b86;
+  --status-needs-dot: #ee3342;
+
+  --status-idle-bg: #1f1f23;
+  --status-idle-border: #323238;
+  --status-idle-text: #a1a1ab;
+  --status-idle-dot: #73737d;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-base: 0ms;
+  }
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
